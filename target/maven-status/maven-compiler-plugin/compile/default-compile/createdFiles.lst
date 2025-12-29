@@ -1,0 +1,10 @@
+com\example\injectiondependances\pres\InstanciationDynamique.class
+com\example\injectiondependances\controller\InjectionController.class
+com\example\injectiondependances\pres\InstanciationXML.class
+com\example\injectiondependances\dao\ICalcul.class
+com\example\injectiondependances\dao\CalculV1.class
+com\example\injectiondependances\pres\InstanciationStatique.class
+com\example\injectiondependances\metier\IGestion.class
+com\example\injectiondependances\InjectionDependancesApplication.class
+com\example\injectiondependances\metier\Gestion.class
+com\example\injectiondependances\dao\CalculV2.class
